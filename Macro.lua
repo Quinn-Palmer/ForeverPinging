@@ -69,7 +69,9 @@ function Macro.Build(settings, attackName)
     -- first means a failed search leaves no target, so nothing gets pinged.
     -- Forced on when there's an attack, or a miss would cast it at whatever
     -- you had targeted before (macro conditions can't check the unit's name).
-    if o.clearIfNotFound or hasAttack then
+    -- Also forced on with "return to previous": otherwise a miss pings your
+    -- current target, then /targetlasttarget hops to the one before it.
+    if o.clearIfNotFound or hasAttack or o.returnToPrevious then
         add("/cleartarget")
     end
 

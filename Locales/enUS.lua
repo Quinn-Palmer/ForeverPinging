@@ -45,7 +45,7 @@ L.OPT_skipDead = "Skip dead"
 L.OPT_enemiesOnly = "Enemies only"
 L.OPT_friendliesOnly = "Friendlies only"
 L.OPT_clearIfNotFound = "Clear target if not found"
-L.OPT_clearIfNotFound_TIP = "Clears your target before searching, so a failed search leaves no target and nothing is pinged. Always on while an attack is set, so a miss never casts at your old target."
+L.OPT_clearIfNotFound_TIP = "Clears your target before searching, so a failed search leaves no target and nothing is pinged. Always on while an attack or Return to previous target is set, so a miss never pings or casts at your old target."
 L.OPT_returnToPrevious = "Return to previous target"
 L.RAID_MARKER = "Raid marker"
 

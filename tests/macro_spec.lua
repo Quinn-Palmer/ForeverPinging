@@ -91,9 +91,9 @@ test("clear target if not found clears first", function()
         "/cleartarget\n/targetexact Night Watch Guard\n/ping [@target,exists]")
 end)
 
-test("return to previous target appended after ping", function()
+test("return to previous target clears first and returns after ping", function()
     eq(Macro.Build(settings({ options = { returnToPrevious = true } })),
-        "/targetexact Night Watch Guard\n/ping [@target,exists]\n/targetlasttarget")
+        "/cleartarget\n/targetexact Night Watch Guard\n/ping [@target,exists]\n/targetlasttarget")
 end)
 
 test("raid marker goes before the ping", function()
